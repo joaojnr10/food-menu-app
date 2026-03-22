@@ -35,10 +35,13 @@ button {
 
 button:hover {
     transform: scale(1.1);
+    
 }
 
 button:active {
     transform: scale(0.9);
+    background-color: #00F5FF;
+    color: #000;
 }
 
 ul {
@@ -55,19 +58,44 @@ li {
     border-radius: 5px;
     padding: 5px;
 }
-
 img {
     width: 100%;
     height: 180px;
     border-radius: 5px;
 }
-
 p {
     color: #ffffff;
 }
-
 .item-price {
     font-weight: bold;
     color: #F59E0B;
 }
+/* 📱 Tablets */
+@media (max-width: 900px) {
+    body {
+        padding: 20px;
+    }
+    ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* 📱 Celulares */
+@media (max-width: 600px) {
 
+    body {
+        padding: 10px;
+    }
+    .container-buttons {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    button {
+        width: 45%;
+        min-width: 120px;
+    }
+
+    ul {
+        grid-template-columns: 1fr;
+    }
+}
